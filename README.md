@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am Kiran, currently pursuing a Bachelor of Technology in Engineering Physics jointly offered by Department of Electrical Engineering and Department of Physics at IIT Madras. My interests span across physics, finance, computer science, history, mathematics, geopolitics and international relations, driving me to explore new challenges and engage in critical thinking. Alongside my academic pursuits, I actively engage in sports like badminton, cricket, tennis and volleyball, and I enjoy the creative process of editing, recording videos and story telling.
+I am Kiran. My interests span across physics, finance, computer science, history, mathematics, geopolitics and international relations, driving me to explore new challenges and engage in critical thinking. Alongside my academic pursuits, I actively engage in sports like badminton, cricket, tennis and volleyball, and I enjoy the creative process of editing, recording videos and story telling.
 
 
 ## 🌐 Socials:
